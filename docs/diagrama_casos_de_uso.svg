@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" width="860" height="520" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Background -->
+  <rect width="860" height="520" fill="#ffffff" />
+
+  <!-- Title -->
+  <text x="430" y="32" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e293b">
+    Diagrama de Casos de Uso — Clínica Veterinária VidaPet (UML)
+  </text>
+
+  <!-- System Boundary -->
+  <rect x="210" y="55" width="440" height="435" rx="8" ry="8" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+  <text x="430" y="80" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">
+    Sistema de Agendamento VidaPet
+  </text>
+
+  <!-- Actor 1: Recepcionista (Left) -->
+  <g stroke="#1e293b" stroke-width="2" fill="none">
+    <circle cx="90" cy="195" r="16" fill="#ffffff" />
+    <line x1="90" y1="211" x2="90" y2="260" />
+    <line x1="64" y1="228" x2="116" y2="228" />
+    <line x1="90" y1="260" x2="68" y2="294" />
+    <line x1="90" y1="260" x2="112" y2="294" />
+  </g>
+  <text x="90" y="316" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">
+    Recepcionista
+  </text>
+
+  <!-- Actor 2: Veterinario (Right) -->
+  <g stroke="#1e293b" stroke-width="2" fill="none">
+    <circle cx="770" cy="340" r="16" fill="#ffffff" />
+    <line x1="770" y1="356" x2="770" y2="405" />
+    <line x1="744" y1="373" x2="796" y2="373" />
+    <line x1="770" y1="405" x2="748" y2="439" />
+    <line x1="770" y1="405" x2="792" y2="439" />
+  </g>
+  <text x="770" y="461" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">
+    Veterinário
+  </text>
+
+  <!-- Association Lines (Recepcionista) -->
+  <g stroke="#475569" stroke-width="1.8">
+    <line x1="118" y1="228" x2="290" y2="128" />
+    <line x1="118" y1="234" x2="290" y2="192" />
+    <line x1="118" y1="240" x2="290" y2="256" />
+    <line x1="118" y1="246" x2="290" y2="320" />
+  </g>
+
+  <!-- Association Lines (Veterinario) -->
+  <g stroke="#475569" stroke-width="1.8">
+    <line x1="742" y1="376" x2="570" y2="384" />
+    <line x1="742" y1="386" x2="570" y2="448" />
+  </g>
+
+  <!-- Use Cases (Ovals) -->
+  <g fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8">
+    <ellipse cx="430" cy="128" rx="140" ry="23" />
+    <ellipse cx="430" cy="192" rx="140" ry="23" />
+    <ellipse cx="430" cy="256" rx="140" ry="23" />
+    <ellipse cx="430" cy="320" rx="140" ry="23" />
+    <ellipse cx="430" cy="384" rx="140" ry="23" />
+    <ellipse cx="430" cy="448" rx="140" ry="23" />
+  </g>
+
+  <!-- Use Case Labels -->
+  <g text-anchor="middle" font-size="13" font-weight="600" fill="#0c4a6e">
+    <text x="430" y="133">UC01: Cadastrar Animal</text>
+    <text x="430" y="197">UC02: Cadastrar Veterinário</text>
+    <text x="430" y="261">UC03: Agendar Consulta</text>
+    <text x="430" y="325">UC04: Cancelar Consulta</text>
+    <text x="430" y="389">UC05: Consultar Agenda do Dia</text>
+    <text x="430" y="453">UC06: Registrar Consulta Realizada</text>
+  </g>
+</svg>
